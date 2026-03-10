@@ -1,0 +1,7 @@
+C:\Users\USER\source\repos\oopweek9\oopweek9\bin\Debug\oopweek9.exe.config
+C:\Users\USER\source\repos\oopweek9\oopweek9\bin\Debug\oopweek9.exe
+C:\Users\USER\source\repos\oopweek9\oopweek9\bin\Debug\oopweek9.pdb
+C:\Users\USER\source\repos\oopweek9\oopweek9\obj\Debug\oopweek9.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\oopweek9\oopweek9\obj\Debug\oopweek9.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\oopweek9\oopweek9\obj\Debug\oopweek9.exe
+C:\Users\USER\source\repos\oopweek9\oopweek9\obj\Debug\oopweek9.pdb
